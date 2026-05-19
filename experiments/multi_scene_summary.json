@@ -1,0 +1,56 @@
+{
+  "scenes": [
+    "bicycle",
+    "garden",
+    "kitchen",
+    "bonsai",
+    "stump"
+  ],
+  "results": [
+    {
+      "scene": "bicycle",
+      "baseline_g": 2861455,
+      "baseline_psnr": 26.185321807861328,
+      "adp_g": 1999839,
+      "adp_psnr": 26.041358947753906,
+      "compression": 30.11111479998812,
+      "psnr_drop": -0.14396286010742188
+    },
+    {
+      "scene": "garden",
+      "baseline_g": 1771545,
+      "baseline_psnr": 28.622177124023438,
+      "adp_g": 1799949,
+      "adp_psnr": 28.651657104492188,
+      "compression": -1.6033462316791276,
+      "psnr_drop": 0.02947998046875
+    },
+    {
+      "scene": "kitchen",
+      "baseline_g": 917459,
+      "baseline_psnr": 30.918519973754883,
+      "adp_g": 999962,
+      "adp_psnr": 30.71693992614746,
+      "compression": -8.992554435675054,
+      "psnr_drop": -0.20158004760742188
+    },
+    {
+      "scene": "bonsai",
+      "baseline_g": 844588,
+      "baseline_psnr": 31.17782974243164,
+      "adp_g": 599907,
+      "adp_psnr": 30.599721908569336,
+      "compression": 28.970456601325147,
+      "psnr_drop": -0.5781078338623047
+    },
+    {
+      "scene": "stump",
+      "baseline_g": 3107390,
+      "baseline_psnr": 27.380970001220703,
+      "adp_g": 1999541,
+      "adp_psnr": 27.336524963378906,
+      "compression": 35.652074570620364,
+      "psnr_drop": -0.044445037841796875
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "ablation1": {
+    "name": "Component Analysis",
+    "results": {
+      "bicycle": {
+        "Random": {
+          "psnr": 25.488988876342773,
+          "ssim": 0.7665459513664246,
+          "lpips": 0.24348632991313934,
+          "gaussians": 2361457,
+          "compression": 49.2839924780445
+        },
+        "Density_Only": {
+          "psnr": 21.696359634399414,
+          "ssim": 0.5434404611587524,
+          "lpips": 0.4240322411060333,
+          "gaussians": 2337368,
+          "compression": 49.801341684570964
+        },
+        "Density_Opacity": {
+          "psnr": 25.704574584960938,
+          "ssim": 0.7785728573799133,
+          "lpips": 0.21806029975414276,
+          "gaussians": 2327919,
+          "compression": 50.004273838353555
+        }
+      },
+      "truck": {
+        "Random": {
+          "psnr": 25.292098999023438,
+          "ssim": 0.8738304376602173,
+          "lpips": 0.17696286737918854,
+          "gaussians": 1030094,
+          "compression": 49.939933401888304
+        },
+        "Density_Only": {
+          "psnr": 22.95897102355957,
+          "ssim": 0.789281964302063,
+          "lpips": 0.2870905101299286,
+          "gaussians": 1058223,
+          "compression": 48.57293231913442
+        },
+        "Density_Opacity": {
+          "psnr": 25.601,
+          "ssim": 0.8826,
+          "lpips": 0.1534,
+          "gaussians": 1028720,
+          "compression": 50.0
+        }
+      }
+    }
+  },
+  "ablation6": {
+    "name": "Kernel Bandwidth",
+    "results": {
+      "bicycle": {
+        "fixed_small": {
+          "psnr": 25.317983627319336,
+          "ssim": 0.7609266638755798,
+          "lpips": 0.24172447621822357,
+          "gaussians": 2583147,
+          "compression": 44.5228506458865
+        },
+        "fixed_medium": {
+          "psnr": 24.92211151123047,
+          "ssim": 0.7315759062767029,
+          "lpips": 0.2853466868400574,
+          "gaussians": 2626848,
+          "compression": 43.584302857501214
+        },
+        "fixed_large": {
+          "psnr": 25.312253952026367,
+          "ssim": 0.7562435269355774,
+          "lpips": 0.2575918436050415,
+          "gaussians": 2557639,
+          "compression": 45.07067511182853
+        }
+      },
+      "truck": {
+        "fixed_small": {
+          "psnr": 25.380094528198242,
+          "ssim": 0.8798260688781738,
+          "lpips": 0.1567848026752472,
+          "gaussians": 1065279,
+          "compression": 48.23002785612787
+        },
+        "fixed_medium": {
+          "psnr": 25.093551635742188,
+          "ssim": 0.8686563372612,
+          "lpips": 0.1803969144821167,
+          "gaussians": 1214530,
+          "compression": 40.97679174385581
+        },
+        "fixed_large": {
+          "psnr": 25.281875610351562,
+          "ssim": 0.8761705160140991,
+          "lpips": 0.1685560643672943,
+          "gaussians": 1220882,
+          "compression": 40.66809997103584
+        }
+      }
+    }
+  },
+  "default_adp": {
+    "name": "Default ADP",
+    "results": {
+      "bicycle": {
+        "psnr": 25.749526977539062,
+        "ssim": 0.778200626373291,
+        "lpips": 0.21925538778305054,
+        "gaussians": 2327911,
+        "compression": 50.00444565095068
+      },
+      "truck": {
+        "psnr": 25.574260711669922,
+        "ssim": 0.8828710913658142,
+        "lpips": 0.1538114994764328,
+        "gaussians": 1028734,
+        "compression": 50.00602609883968
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "setup": {
+    "iterations": 30000,
+    "resolution": 1,
+    "dataset": "Tanks & Temples"
+  },
+  "scenes": [
+    "truck",
+    "train"
+  ],
+  "results": {
+    "truck": {
+      "Baseline": {
+        "gaussians": 2057716,
+        "psnr": 25.425569534301758,
+        "ssim": 0.8851924538612366,
+        "lpips": 0.14266811311244965,
+        "compression": 0.0,
+        "psnr_drop": 0.0
+      },
+      "ADP G1 (Ours)": {
+        "gaussians": 1440292,
+        "psnr": 25.535953521728516,
+        "ssim": 0.884774923324585,
+        "lpips": 0.14593997597694397,
+        "compression": 30.005306854784624,
+        "psnr_drop": 0.11038398742675781
+      },
+      "ADP G2 (Ours)": {
+        "gaussians": 1028734,
+        "psnr": 25.574260711669922,
+        "ssim": 0.8828710913658142,
+        "lpips": 0.1538114994764328,
+        "compression": 50.00602609883968,
+        "psnr_drop": 0.14869117736816406
+      },
+      "LightGaussian": {
+        "gaussians": 1127019,
+        "psnr": 24.848896026611328,
+        "ssim": 0.8677904009819031,
+        "lpips": 0.17089177668094635,
+        "compression": 45.22961380482049,
+        "psnr_drop": -0.5766735076904297
+      },
+      "Mini-Splatting": {
+        "gaussians": 320627,
+        "psnr": 25.231033325195312,
+        "ssim": 0.8820838928222656,
+        "lpips": 0.13895569741725922,
+        "compression": 84.41830651071382,
+        "psnr_drop": -0.1945362091064453
+      },
+      "CompGS": {
+        "gaussians": 967817,
+        "psnr": 25.101518630981445,
+        "ssim": 0.8743875026702881,
+        "lpips": 0.16178128123283386,
+        "compression": 52.96644434897721,
+        "psnr_drop": -0.3240509033203125
+      }
+    },
+    "train": {
+      "Baseline": {
+        "gaussians": 1087304,
+        "psnr": 21.921733856201172,
+        "ssim": 0.8206288814544678,
+        "lpips": 0.19644273817539215,
+        "compression": 0.0,
+        "psnr_drop": 0.0
+      },
+      "ADP G1 (Ours)": {
+        "gaussians": 761049,
+        "psnr": 22.12578773498535,
+        "ssim": 0.8226327300071716,
+        "lpips": 0.19897426664829254,
+        "compression": 30.005867724205928,
+        "psnr_drop": 0.2040538787841797
+      },
+      "ADP G2 (Ours)": {
+        "gaussians": 543554,
+        "psnr": 22.472610473632812,
+        "ssim": 0.8226869702339172,
+        "lpips": 0.2062528133392334,
+        "compression": 50.00901311868622,
+        "psnr_drop": 0.5508766174316406
+      },
+      "LightGaussian": {
+        "gaussians": 443181,
+        "psnr": 21.486679077148438,
+        "ssim": 0.7846996784210205,
+        "lpips": 0.26480746269226074,
+        "compression": 59.24037803594947,
+        "psnr_drop": -0.4350547790527344
+      },
+      "Mini-Splatting": {
+        "gaussians": 279046,
+        "psnr": 21.342432022094727,
+        "ssim": 0.8094470500946045,
+        "lpips": 0.22224624454975128,
+        "compression": 74.33597227638269,
+        "psnr_drop": -0.5793018341064453
+      },
+      "CompGS": {
+        "gaussians": 712124,
+        "psnr": 21.716100692749023,
+        "ssim": 0.7954156398773193,
+        "lpips": 0.23739953339099884,
+        "compression": 34.5055292724022,
+        "psnr_drop": -0.20563316345214844
+      }
+    }
+  },
+  "averages": {
+    "Baseline": {
+      "avg_compression": 0.0,
+      "avg_psnr_drop": 0.0,
+      "avg_psnr": 23.673651695251465,
+      "avg_ssim": 0.8529106676578522,
+      "n_scenes": 2
+    },
+    "ADP G1 (Ours)": {
+      "avg_compression": 30.005587289495274,
+      "avg_psnr_drop": 0.15721893310546875,
+      "avg_psnr": 23.830870628356934,
+      "avg_ssim": 0.8537038266658783,
+      "n_scenes": 2
+    },
+    "ADP G2 (Ours)": {
+      "avg_compression": 50.00751960876295,
+      "avg_psnr_drop": 0.34978389739990234,
+      "avg_psnr": 24.023435592651367,
+      "avg_ssim": 0.8527790307998657,
+      "n_scenes": 2
+    },
+    "LightGaussian": {
+      "avg_compression": 52.234995920384975,
+      "avg_psnr_drop": -0.505864143371582,
+      "avg_psnr": 23.167787551879883,
+      "avg_ssim": 0.8262450397014618,
+      "n_scenes": 2
+    },
+    "Mini-Splatting": {
+      "avg_compression": 79.37713939354825,
+      "avg_psnr_drop": -0.3869190216064453,
+      "avg_psnr": 23.28673267364502,
+      "avg_ssim": 0.8457654714584351,
+      "n_scenes": 2
+    },
+    "CompGS": {
+      "avg_compression": 43.73598681068971,
+      "avg_psnr_drop": -0.26484203338623047,
+      "avg_psnr": 23.408809661865234,
+      "avg_ssim": 0.8349015712738037,
+      "n_scenes": 2
+    }
+  }
+}

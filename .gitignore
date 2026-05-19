@@ -1,0 +1,96 @@
+# ====================================================================
+# Gitignore Configuration for 3DGS-ADP Research Project
+# ====================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.dll
+*.exe
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.ipynb_checkpoints
+.pytest_cache/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDE and Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# --- OS Specific ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Datasets ---
+# Ignore all raw dataset files, but keep the directory layout in Git
+data/*
+!data/.gitkeep
+
+# --- Training Outputs & Checkpoints ---
+# Ignore checkpoints and evaluation runs as they are very large
+model_bicycle/
+output/
+model_*/
+output_*/
+
+# --- SIBR Viewer ---
+# Ignore SIBR viewer executables, DLLs, and shaders, but keep folder in Git
+sibr_viewer/*
+!sibr_viewer/.gitkeep
+
+# --- Nested Baseline Repositories ---
+# These are unmodified external Git repositories (tracked independently)
+Compact-3DGS/
+LightGaussian/
+mini-splatting/
+
+# --- Git Backups ---
+# Ignore the backed up .git folders in tracked sub-repositories
+**/.git_backup/
+
+# --- Temp & Colab Archives ---
+# Ignore local zip archives created for uploading to Colab
+*.zip
+*.tar.gz
+*.tgz
+sibr_viewer/

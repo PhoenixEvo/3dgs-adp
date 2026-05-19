@@ -1,0 +1,64 @@
+# Inputs:
+#   positions: Tensor (N, 3)    # Gaussian centers
+#   k: int = 20                 # k-NN
+#   prune_rate: float           # e.g., 0.02/0.03/0.05
+#   min_gaussians: int          # e.g., 2.0M / 1.5M / 2.3M
+#   importance: Tensor (N,) or None   # importance score (optional)
+#   importance_guard: float = 0.3     # protect top importance
+#
+# Output:
+#   prune_mask: Bool Tensor (N,)  # True = prune, False = keep
+
+function adp_topk(positions, k, prune_rate, min_gaussians,
+                  importance=None, importance_guard=0.3):
+
+    N = positions.shape[0]
+
+    # 1) k-NN search (CPU KD-Tree or GPU kernel)
+    neighbor_indices, neighbor_distances = knn_search(positions, k)
+
+    # 2) Adaptive bandwidth (per point)
+    bandwidth = median(neighbor_distances, axis=1)  # shape (N,)
+
+    # 3) KDE density
+    density = compute_kde_density(positions, neighbor_indices, bandwidth)
+    # density shape: (N,)
+
+    # 4) Normalize density to [0,1]
+    rho_min, rho_max = density.min(), density.max()
+    if rho_max == rho_min:
+        density_norm = zeros_like(density)
+    else:
+        density_norm = (density - rho_min) / (rho_max - rho_min)
+
+    # 5) Rank by density_norm (redundancy score)
+    # Higher density_norm → more redundant → prune earlier
+    sorted_idx = argsort(density_norm, descending=True)
+
+    # 6) Determine how many to prune (respect min_gaussians)
+    max_prune_by_rate = int(prune_rate * N)
+    max_prune_by_cap  = max(0, N - min_gaussians)
+    k_prune = min(max_prune_by_rate, max_prune_by_cap)
+
+    prune_mask = zeros_bool(N)
+
+    if k_prune > 0:
+        # Optional: protect important points
+        if importance is not None:
+            # Mark high-importance points to keep
+            protect = importance > importance_guard
+            # Iterate sorted_idx and skip protected points
+            count = 0
+            for idx in sorted_idx:
+                if count >= k_prune:
+                    break
+                if protect[idx]:
+                    continue  # keep
+                prune_mask[idx] = True
+                count += 1
+        else:
+            # Simple: prune top-k_prune by density_norm
+            topk_idx = sorted_idx[:k_prune]
+            prune_mask[topk_idx] = True
+
+    return prune_mask

@@ -1,0 +1,39 @@
+[OK] Evaluation summary saved to /content/drive/MyDrive/3DGS_ADP/output/bicycle_7k_topk_g1_default/eval_logs/summary_7000.json
+{
+  "scene": "bicycle",
+  "dataset": "Mip-NeRF 360",
+  "model_path": "/content/drive/MyDrive/3DGS_ADP/output/bicycle_7k_topk_g1_default",
+  "iteration": 7000,
+  "num_gaussians": 1999833,
+  "model_size_mb": 472.98,
+  "fps_render": null,
+  "SSIM": 0.8114766478538513,
+  "PSNR": 26.04656219482422,
+  "LPIPS": 0.18968448042869568
+}
+[OK] Evaluation summary saved to /content/drive/MyDrive/3DGS_ADP/output/bicycle_7k_topk_g2_aggressive/eval_logs/summary_7000.json
+{
+  "scene": "bicycle",
+  "dataset": "Mip-NeRF 360",
+  "model_path": "/content/drive/MyDrive/3DGS_ADP/output/bicycle_7k_topk_g2_aggressive",
+  "iteration": 7000,
+  "num_gaussians": 1499853,
+  "model_size_mb": 354.73,
+  "fps_render": null,
+  "SSIM": 0.8061370849609375,
+  "PSNR": 25.898059844970703,
+  "LPIPS": 0.19719772040843964
+}
+[OK] Evaluation summary saved to /content/drive/MyDrive/3DGS_ADP/output/bicycle_7k_topk_g3_conservative/eval_logs/summary_7000.json
+{
+  "scene": "bicycle",
+  "dataset": "Mip-NeRF 360",
+  "model_path": "/content/drive/MyDrive/3DGS_ADP/output/bicycle_7k_topk_g3_conservative",
+  "iteration": 7000,
+  "num_gaussians": 2299835,
+  "model_size_mb": 543.94,
+  "fps_render": null,
+  "SSIM": 0.812254786491394,
+  "PSNR": 26.037878036499023,
+  "LPIPS": 0.1874508410692215
+}
