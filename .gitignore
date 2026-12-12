@@ -94,3 +94,18 @@ mini-splatting/
 *.tar.gz
 *.tgz
 sibr_viewer/
+
+# Local archives, original export tooling and generated media
+/research_archive/
+/portfolio/
+/portfolio_exports/
+/datasets/
+/gaussian-splatting/output/
+*.ply
+*.pth
+*.ckpt
+*.mp4
+*.bundle
+.env
+.env.*
+!.env.example
