@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the GTSD 2026 paper when using ADP."
+title: "Adaptive Density-Based Geometry Compression for Efficient 3D Gaussian Splatting"
+type: software
+repository-code: "https://github.com/PhoenixEvo/3dgs-adp"
+authors:
+  - family-names: Nguyen
+    given-names: Nhat-Phat
+    orcid: "https://orcid.org/0009-0003-5580-3089"
+  - family-names: Pham
+    given-names: Quoc-Hung
+    orcid: "https://orcid.org/0009-0009-8803-1832"
+  - family-names: Hoang
+    given-names: Van-Dung
+    orcid: "https://orcid.org/0000-0001-7554-1707"
+preferred-citation:
+  type: conference-paper
+  title: "Adaptive Density-Based Geometry Compression for Efficient 3D Gaussian Splatting"
+  authors:
+    - family-names: Nguyen
+      given-names: Nhat-Phat
+    - family-names: Pham
+      given-names: Quoc-Hung
+    - family-names: Hoang
+      given-names: Van-Dung
+  collection-title: "8th International Conference on Green Technology and Sustainable Development (GTSD)"
+  year: 2026
