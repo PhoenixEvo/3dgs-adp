@@ -563,7 +563,7 @@ The `Top view` renders the SfM point cloud in another view with the correspondin
 It is a 3D view so the user can navigate through it just as in the `Point view` (modes available: FPS, trackball, orbit).
 <!-- _gif showing the top view, showing it is realtime_ -->
 <!-- ![topViewOpen_1.gif](../assets/topViewOpen_1_1709560483017_0.gif) -->
-![top view open](assets/top_view_open.gif)
+[Top view demo](https://github.com/graphdeco-inria/gaussian-splatting/blob/main/assets/top_view_open.gif)
 
 Options are available to customize this view, meshes can be disabled/enabled and their scales can be modified. 
 <!-- _gif showing different options_ -->
@@ -572,7 +572,7 @@ Options are available to customize this view, meshes can be disabled/enabled and
 A useful additional functionality is to move to the position of an input image, and progressively fade out to the SfM point view in that position (e.g., to verify camera alignment). Views from input cameras can be displayed in the `Top view` (*note that `--images-path` must be set in the command line*). One can snap the `Top view` camera to the closest input camera from the user camera in the `Point view` by clicking `Top view settings > Cameras > Snap to closest`. 
 <!-- _gif showing for a snapped camera the ground truth image with alpha_ -->
 <!-- ![topViewImageAlpha.gif](../assets/topViewImageAlpha_1709560852268_0.gif) -->
-![top view image alpha](assets/top_view_image_alpha.gif)
+[Top view image alpha demo](https://github.com/graphdeco-inria/gaussian-splatting/blob/main/assets/top_view_image_alpha.gif)
 
 ### OpenXR support
 

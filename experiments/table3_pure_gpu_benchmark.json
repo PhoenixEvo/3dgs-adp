@@ -1,0 +1,62 @@
+{
+  "gpu": "NVIDIA L4",
+  "benchmark_protocol": "Pure GPU GaussianRasterizer forward pass (10 warmup views, 5 full test-set passes with torch.cuda.synchronize(), no PNG/disk I/O)",
+  "scenes": {
+    "Bicycle": {
+      "resolution": "1/4 (1236x822)",
+      "test_views": 25,
+      "Baseline": {
+        "gaussians": 4656236,
+        "ply_mib": 1101.2,
+        "ply_mb_decimal": 1154.8,
+        "pure_gpu_fps_mean": 27.8,
+        "pure_gpu_fps_runs": [27.8, 27.8, 27.8, 27.8, 27.7],
+        "peak_vram_mib": 4805.7
+      },
+      "ADP-G1": {
+        "gaussians": 3259198,
+        "ply_mib": 770.8,
+        "ply_mb_decimal": 808.3,
+        "pure_gpu_fps_mean": 44.3,
+        "pure_gpu_fps_runs": [44.6, 44.0, 44.5, 44.2, 44.2],
+        "peak_vram_mib": 3892.8
+      },
+      "ADP-G2": {
+        "gaussians": 2327911,
+        "ply_mib": 550.6,
+        "ply_mb_decimal": 577.3,
+        "pure_gpu_fps_mean": 65.1,
+        "pure_gpu_fps_runs": [65.6, 65.3, 64.6, 65.4, 64.8],
+        "peak_vram_mib": 3326.3
+      }
+    },
+    "Truck": {
+      "resolution": "full (979x546)",
+      "test_views": 32,
+      "Baseline": {
+        "gaussians": 2057716,
+        "ply_mib": 486.7,
+        "ply_mb_decimal": 510.3,
+        "pure_gpu_fps_mean": 61.7,
+        "pure_gpu_fps_runs": [62.0, 61.3, 61.9, 61.4, 61.8],
+        "peak_vram_mib": 3079.3
+      },
+      "ADP-G1": {
+        "gaussians": 1440292,
+        "ply_mib": 340.6,
+        "ply_mb_decimal": 357.2,
+        "pure_gpu_fps_mean": 89.1,
+        "pure_gpu_fps_runs": [89.6, 89.9, 87.6, 89.3, 89.1],
+        "peak_vram_mib": 2693.6
+      },
+      "ADP-G2": {
+        "gaussians": 1028734,
+        "ply_mib": 243.3,
+        "ply_mb_decimal": 255.1,
+        "pure_gpu_fps_mean": 125.9,
+        "pure_gpu_fps_runs": [127.0, 126.7, 126.6, 123.3, 125.8],
+        "peak_vram_mib": 2439.7
+      }
+    }
+  }
+}
