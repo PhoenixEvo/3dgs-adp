@@ -104,6 +104,24 @@ def compute_adaptive_density_mask(
         ...     combine_opacity=False
         ... )
     """
+    with torch.no_grad():
+        return _compute_adaptive_density_mask_impl(
+            positions, opacities, k_neighbors, density_threshold,
+            bandwidth_method, combine_opacity, min_opacity, use_gpu,
+            use_hybrid, gradients, hybrid_density_weight, hybrid_opacity_weight,
+            hybrid_gradient_weight, hybrid_score_threshold, gradient_importance_threshold,
+            use_topk, topk_prune_rate, topk_importance_threshold, topk_min_gaussians
+        )
+
+
+def _compute_adaptive_density_mask_impl(
+    positions, opacities, k_neighbors, density_threshold,
+    bandwidth_method, combine_opacity, min_opacity, use_gpu,
+    use_hybrid, gradients, hybrid_density_weight, hybrid_opacity_weight,
+    hybrid_gradient_weight, hybrid_score_threshold, gradient_importance_threshold,
+    use_topk, topk_prune_rate, topk_importance_threshold, topk_min_gaussians
+):
+    """Internal implementation — always called under torch.no_grad()."""
     N = positions.shape[0]
     
     # Edge case: too few points

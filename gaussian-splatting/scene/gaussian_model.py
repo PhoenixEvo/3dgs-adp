@@ -577,16 +577,16 @@ class GaussianModel:
                 )
             else:
                 # LEGACY MODE: Pure density or density+opacity pruning
-            prune_mask = compute_adaptive_density_mask(
-                positions=self._xyz,
-                opacities=self.get_opacity,
-                k_neighbors=self.adp_k_neighbors,
-                density_threshold=self.adp_density_threshold,
-                bandwidth_method=self.adp_bandwidth,
-                combine_opacity=self.adp_combine_opacity,
+                prune_mask = compute_adaptive_density_mask(
+                    positions=self._xyz,
+                    opacities=self.get_opacity,
+                    k_neighbors=self.adp_k_neighbors,
+                    density_threshold=self.adp_density_threshold,
+                    bandwidth_method=self.adp_bandwidth,
+                    combine_opacity=self.adp_combine_opacity,
                     min_opacity=min_opacity,
                     use_hybrid=False
-            )
+                )
         else:
             # Fallback to vanilla opacity-based pruning
             prune_mask = (self.get_opacity < min_opacity).squeeze()
