@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "run": "bicycle_30k_baseline",
+    "files": {
+      "results.json": "3a685932f66dc34ff03b9de0eee84384cf165a70241f3623b2bbf6ee512031a8",
+      "cameras.json": "ada984e0ba8ff8a532378dc7066002fa2aae3a7cd0a67dec449c6f7065430f66",
+      "input.ply": "663d07b13c915fd00f4424a95a14b8d1ca0554825a1d14472e6840b1512e7c89",
+      "cfg_args": "ee684967e494adb019b7f918b2a17cc36056547e8659e905fc4e8d042ba5de66",
+      "point_cloud.ply": "3567f91c01ed30d4ab4cdc611116755f62e81ea99dae9887ad2bc9b094c43a14"
+    }
+  },
+  "adp30": {
+    "run": "bicycle_30k_topk_g1_default",
+    "files": {
+      "results.json": "49aa50761a376364dc93c18be0c8c912db2b3d732cc4500437ac3e312d1d60be",
+      "cameras.json": "ada984e0ba8ff8a532378dc7066002fa2aae3a7cd0a67dec449c6f7065430f66",
+      "input.ply": "663d07b13c915fd00f4424a95a14b8d1ca0554825a1d14472e6840b1512e7c89",
+      "cfg_args": "d9c6fde38fcddd18dc73e841d13420696a7db37207961a3cb19408d8b973e72e",
+      "point_cloud.ply": "b3f1a7044fc851f33f19b983040da62a1c8ae485eb5a0ee141a568706be80d8a"
+    }
+  },
+  "adp50": {
+    "run": "bicycle_30k_topk_g2_aggressive",
+    "files": {
+      "results.json": "da9d105180622dd616f1a6b003c0c33ae459148f0c30513c90ff7b7a25ebb9fb",
+      "cfg_args": "2044fa9ab80906335514d37aecca67b4f499eeee5f5db5cdff3056d3bebc98d7",
+      "input.ply": "663d07b13c915fd00f4424a95a14b8d1ca0554825a1d14472e6840b1512e7c89",
+      "cameras.json": "ada984e0ba8ff8a532378dc7066002fa2aae3a7cd0a67dec449c6f7065430f66",
+      "point_cloud.ply": "2f62c34da66b7e5d4f4137dfc9cf3c05aa671cf9e36625cdeba53b223b246737"
+    }
+  }
+}
